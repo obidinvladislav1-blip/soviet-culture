@@ -45,6 +45,26 @@ nav a:hover{
     color:#ffb3b3;
 }
 
+.lang-btn{
+    background:transparent;
+    color:white;
+    border:1.5px solid rgba(255,255,255,0.5);
+    padding:5px 12px;
+    border-radius:6px;
+    cursor:pointer;
+    font-weight:bold;
+    font-size:0.85rem;
+    letter-spacing:0.05em;
+    transition:0.3s;
+    margin-left:15px;
+    vertical-align:middle;
+}
+
+.lang-btn:hover{
+    background:rgba(255,255,255,0.15);
+    border-color:white;
+}
+
 .container{
     width:90%;
     max-width:1200px;
